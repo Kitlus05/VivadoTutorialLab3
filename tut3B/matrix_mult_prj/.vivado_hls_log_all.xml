@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vivadoHLSLog:LogRoot xmlns:vivadoHLSLog="www.xilinx.com/vivadoHLSLog">
+  <errorLogs>
+    <logs>
+      <synLog/>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </errorLogs>
+  <warningLogs>
+    <logs>
+      <synLog>
+        <logs message="WARNING: [SCHED 204-69] Unable to schedule 'store' operation ('prod_addr_6_write_ln16', ../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:16) of variable 'add_ln16_27', ../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:16 on array 'prod' due to limited memory ports. Please consider using a memory core with more ports or partitioning the array 'prod'." projectName="matrix_mult_prj" solutionName="solution5" date="2026-05-25T15:10:50.651+0700" type="Warning"/>
+        <logs message="WARNING: [SCHED 204-69] Unable to schedule 'load' operation ('b_load_2', ../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:16) on array 'b' due to limited memory ports. Please consider using a memory core with more ports or partitioning the array 'b'." projectName="matrix_mult_prj" solutionName="solution5" date="2026-05-25T15:10:49.798+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-484] The 'config_sdx -optimization_level' command is deprecated and will be removed in a future release." projectName="matrix_mult_prj" solutionName="solution5" date="2026-05-25T15:10:32.790+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-483] The 'config_sdx -optimization_level' command is deprecated and will be removed in a future release. Use 'config_export -vivado_optimization_level' as its replacement." projectName="matrix_mult_prj" solutionName="solution5" date="2026-05-25T15:10:32.744+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-484] The 'config_sdx -optimization_level' command is deprecated and will be removed in a future release." projectName="matrix_mult_prj" solutionName="solution4" date="2026-05-25T15:02:18.333+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-483] The 'config_sdx -optimization_level' command is deprecated and will be removed in a future release. Use 'config_export -vivado_optimization_level' as its replacement." projectName="matrix_mult_prj" solutionName="solution4" date="2026-05-25T15:02:18.310+0700" type="Warning"/>
+        <logs message="WARNING: [SCHED 204-69] Unable to schedule 'load' operation ('b_load_2', ../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:16) on array 'b' due to limited memory ports. Please consider using a memory core with more ports or partitioning the array 'b'." projectName="matrix_mult_prj" solutionName="solution3" date="2026-05-25T14:53:23.733+0700" type="Warning"/>
+        <logs message="WARNING: [SCHED 204-69] Unable to schedule 'load' operation ('a_load', ../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:16) on array 'a' due to limited memory ports. Please consider using a memory core with more ports or partitioning the array 'a'." projectName="matrix_mult_prj" solutionName="solution3" date="2026-05-25T14:53:23.728+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-484] The 'config_sdx -optimization_level' command is deprecated and will be removed in a future release." projectName="matrix_mult_prj" solutionName="solution3" date="2026-05-25T14:53:16.422+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-483] The 'config_sdx -optimization_level' command is deprecated and will be removed in a future release. Use 'config_export -vivado_optimization_level' as its replacement." projectName="matrix_mult_prj" solutionName="solution3" date="2026-05-25T14:53:16.403+0700" type="Warning"/>
+        <logs message="WARNING: [SCHED 204-68] The II Violation in module 'matrix_mult' (Loop: Product): Unable to enforce a carried dependence constraint (II = 1, distance = 1, offset = 1)&#xD;&#xA;   between 'store' operation ('prod_addr_write_ln16', ../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:16) of variable 'add_ln16', ../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:16 on array 'prod' and 'load' operation ('prod_load', ../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:16) on array 'prod'." projectName="matrix_mult_prj" solutionName="solution2" date="2026-05-25T14:28:22.969+0700" type="Warning"/>
+        <logs message="WARNING: [XFORM 203-542] Cannot flatten a loop nest 'Col' (../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:12:40) in function 'matrix_mult' : &#xD;&#xA;&#xD;&#xA;the outer loop is not a perfect loop." projectName="matrix_mult_prj" solutionName="solution2" date="2026-05-25T14:28:22.878+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-484] The 'config_sdx -optimization_level' command is deprecated and will be removed in a future release." projectName="matrix_mult_prj" solutionName="solution2" date="2026-05-25T14:28:15.880+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-483] The 'config_sdx -optimization_level' command is deprecated and will be removed in a future release. Use 'config_export -vivado_optimization_level' as its replacement." projectName="matrix_mult_prj" solutionName="solution2" date="2026-05-25T14:28:15.861+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-484] The 'config_sdx -optimization_level' command is deprecated and will be removed in a future release." projectName="matrix_mult_prj" solutionName="solution1" date="2026-05-25T14:16:00.186+0700" type="Warning"/>
+        <logs message="WARNING: [HLS 200-483] The 'config_sdx -optimization_level' command is deprecated and will be removed in a future release. Use 'config_export -vivado_optimization_level' as its replacement." projectName="matrix_mult_prj" solutionName="solution1" date="2026-05-25T14:16:00.170+0700" type="Warning"/>
+      </synLog>
+      <simLog/>
+      <mgLog/>
+      <packageLog/>
+      <csimLog/>
+    </logs>
+  </warningLogs>
+</vivadoHLSLog:LogRoot>

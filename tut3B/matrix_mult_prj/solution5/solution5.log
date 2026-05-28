@@ -1,0 +1,68 @@
+==============================================================
+Vivado(TM) HLS - High-Level Synthesis from C, C++ and SystemC v2019.2 (64-bit)
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+==============================================================
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 5ns.
+INFO: [HLS 200-10] Setting target device to 'xc7z020-clg484-1'
+INFO: [HLS 200-435] Setting 'config_sdx -optimization_level' configuration: config_export -vivado_optimization_level=2
+INFO: [HLS 200-435] Setting 'config_sdx -target' configuration: config_export -vivado_optimization_level=2
+INFO: [HLS 200-435] Setting 'config_sdx -target' configuration: set_clock_uncertainty default
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 0.625ns.
+WARNING: [HLS 200-483] The 'config_sdx -optimization_level' command is deprecated and will be removed in a future release. Use 'config_export -vivado_optimization_level' as its replacement.
+INFO: [HLS 200-435] Setting 'config_sdx -optimization_level' configuration: config_export -vivado_optimization_level=2
+INFO: [HLS 200-435] Setting 'config_sdx -target' configuration: config_export -vivado_optimization_level=2
+INFO: [HLS 200-435] Setting 'config_sdx -target' configuration: set_clock_uncertainty default
+WARNING: [HLS 200-484] The 'config_sdx -optimization_level' command is deprecated and will be removed in a future release.
+INFO: [SCHED 204-61] Option 'relax_ii_for_timing' is enabled, will increase II to preserve clock frequency constraints.
+INFO: [HLS 200-10] Analyzing design file '../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp' ... 
+INFO: [HLS 200-111] Finished Linking Time (s): cpu = 00:00:02 ; elapsed = 00:00:16 . Memory (MB): peak = 185.973 ; gain = 93.484
+INFO: [HLS 200-111] Finished Checking Pragmas Time (s): cpu = 00:00:02 ; elapsed = 00:00:16 . Memory (MB): peak = 185.973 ; gain = 93.484
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms Time (s): cpu = 00:00:02 ; elapsed = 00:00:17 . Memory (MB): peak = 185.973 ; gain = 93.484
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability Time (s): cpu = 00:00:02 ; elapsed = 00:00:17 . Memory (MB): peak = 185.973 ; gain = 93.484
+INFO: [XFORM 203-502] Unrolling all loops for pipelining in function 'matrix_mult' (../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:5).
+INFO: [HLS 200-489] Unrolling loop 'Row' (../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:10) in function 'matrix_mult' completely with a factor of 5.
+INFO: [HLS 200-489] Unrolling loop 'Col' (../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:12) in function 'matrix_mult' completely with a factor of 5.
+INFO: [HLS 200-489] Unrolling loop 'Product' (../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:15) in function 'matrix_mult' completely with a factor of 5.
+INFO: [XFORM 203-131] Reshaping array 'a' (../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:5) in dimension 2 completely.
+INFO: [XFORM 203-131] Reshaping array 'b' (../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:6) in dimension 1 completely.
+INFO: [XFORM 203-11] Balancing expressions in function 'matrix_mult' (../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:5)...100 expression(s) balanced.
+INFO: [HLS 200-111] Finished Pre-synthesis Time (s): cpu = 00:00:04 ; elapsed = 00:00:19 . Memory (MB): peak = 185.973 ; gain = 93.484
+INFO: [HLS 200-111] Finished Architecture Synthesis Time (s): cpu = 00:00:04 ; elapsed = 00:00:19 . Memory (MB): peak = 185.973 ; gain = 93.484
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'matrix_mult' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'matrix_mult' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining function 'matrix_mult'.
+WARNING: [SCHED 204-69] Unable to schedule 'load' operation ('b_load_2', ../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:16) on array 'b' due to limited memory ports. Please consider using a memory core with more ports or partitioning the array 'b'.
+WARNING: [SCHED 204-69] Unable to schedule 'store' operation ('prod_addr_6_write_ln16', ../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:16) of variable 'add_ln16_27', ../zynq-book-master/zynq-book-master/hls/tut3A/matrix_mult.cpp:16 on array 'prod' due to limited memory ports. Please consider using a memory core with more ports or partitioning the array 'prod'.
+INFO: [SCHED 204-61] Pipelining result : Target II = 1, Final II = 13, Depth = 24.
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111]  Elapsed time: 20.33 seconds; current allocated memory: 105.174 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111]  Elapsed time: 0.373 seconds; current allocated memory: 106.849 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'matrix_mult' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'matrix_mult/a' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matrix_mult/b' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'matrix_mult/prod' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'matrix_mult' to 'ap_ctrl_hs'.
+INFO: [SYN 201-210] Renamed object name 'matrix_mult_mac_muladd_8s_8s_16ns_16_3_1' to 'matrix_mult_mac_mbkb' due to the length limit 20
+INFO: [SYN 201-210] Renamed object name 'matrix_mult_mac_muladd_8s_8s_16s_16_3_1' to 'matrix_mult_mac_mcud' due to the length limit 20
+INFO: [RTGEN 206-100] Generating core module 'matrix_mult_mac_mbkb': 50 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'matrix_mult_mac_mcud': 25 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'matrix_mult'.
+INFO: [HLS 200-111]  Elapsed time: 0.631 seconds; current allocated memory: 110.271 MB.
+INFO: [HLS 200-789] **** Estimated Fmax: 239.81 MHz
+INFO: [HLS 200-111] Finished generating all RTL models Time (s): cpu = 00:00:06 ; elapsed = 00:00:23 . Memory (MB): peak = 185.973 ; gain = 93.484
+INFO: [VHDL 208-304] Generating VHDL RTL for matrix_mult.
+INFO: [VLOG 209-307] Generating Verilog RTL for matrix_mult.
+INFO: [HLS 200-112] Total elapsed time: 23.322 seconds; peak allocated memory: 110.271 MB.

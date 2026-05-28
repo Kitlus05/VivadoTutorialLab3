@@ -1,0 +1,5 @@
+   Build using "D:/Xilinx/Vivado/2019.2/tps/win64/msys64/mingw64/bin/g++"
+   Compiling matrix_mult_test.cpp_pre.cpp.tb.cpp
+   Compiling matrix_mult.cpp_pre.cpp.tb.cpp
+   Compiling apatb_matrix_mult.cpp
+   Generating cosim.tv.exe
